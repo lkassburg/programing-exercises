@@ -1,34 +1,34 @@
 # Programming Exercises
 
-Diese Sammlung gibt einen Einblick in meine Programmierarbeit im Studium der Wirtschaftsmathematik an der TU Berlin. Sie enthält ausgewählte Lösungen aus Computerorientierter Mathematik I und II.
+This collection provides an insight into my programming work as a Business Mathematics student at TU Berlin. It contains selected solutions from Computer-Oriented Mathematics I and II.
 
-Die Python-Aufgaben stammen aus dem ersten Semester und behandeln grundlegende mathematische Algorithmen. Die Julia-Aufgaben aus dem zweiten Semester bauen darauf auf und umfassen umfangreichere Datenstrukturen und deren Anwendungen.
+The Python exercises are from the first semester and cover basic mathematical algorithms. The Julia exercises from the second semester build on these foundations and cover more involved data structures and their applications.
 
 ## Python
 
-| Datei | Inhalt |
+| File | Contents |
 | --- | --- |
-| `python/PA06.py` | Prüfen einer Knotenfolge auf die einmalige Nutzung aller Kanten und Ergänzen von Kanten für eine Eulertour in einem zusammenhängenden Graphen. |
-| `python/PA07.py` | Einlesen eines Labyrinths und Berechnen der kürzesten Entfernung zwischen zwei Punkten mit Breitensuche. |
-| `python/PA11.py` | LU-Zerlegung und Lösen linearer Gleichungssysteme durch Vorwärts- und Rückwärtseinsetzen. |
+| `python/PA06.py` | Checking whether a vertex sequence uses every edge exactly once and adding edges to allow an Eulerian circuit in a connected graph. |
+| `python/PA07.py` | Reading a maze from a file and finding the shortest distance between two points using breadth-first search. |
+| `python/PA11.py` | LU decomposition and solving systems of linear equations using forward and backward substitution. |
 
-Die LU-Zerlegung folgt den Aufgabenannahmen mit ganzzahliger Zerlegung und ganzzahligen Lösungen. Sie verwendet keine Pivotisierung und ist kein allgemeiner numerischer Gleichungssystemlöser.
+The LU decomposition follows the exercise assumptions of integer-valued factors and solutions. It does not use pivoting and is not a general-purpose numerical solver.
 
-Für die Labyrinthsuche liegt eine kleine Eingabedatei `python/labyrinth.dat` bei. `P` bezeichnet passierbare Felder und `U` Hindernisse. Die Koordinaten beginnen bei 0. Ohne expliziten Dateipfad wird `labyrinth.dat` im aktuellen Arbeitsverzeichnis gesucht.
+A small input file, `python/labyrinth.dat`, is included for the maze search. `P` denotes traversable cells and `U` denotes obstacles. Coordinates start at 0. Unless an explicit file path is provided, `labyrinth.dat` is read from the current working directory.
 
 ## Julia
 
-| Datei | Inhalt |
+| File | Contents |
 | --- | --- |
-| `julia/PA03.jl` | Eigene Min- und Max-Heaps sowie Berechnen des laufenden Medians eines Datenstroms mit zwei Heaps. |
-| `julia/PA05.jl` | Huffman-Codierung mit Zeichenhäufigkeiten, Baumkonstruktion sowie Kodieren und Dekodieren von Texten. |
+| `julia/PA03.jl` | Custom min-heaps and max-heaps, and calculation of the running median of a data stream using two heaps. |
+| `julia/PA05.jl` | Huffman coding, including character frequencies, tree construction, and encoding and decoding text. |
 
-## Verwendung
+## Usage
 
-Benötigt werden Python 3 beziehungsweise Julia. Die Aufgaben verwenden keine externen Pakete. Die Dateien definieren Funktionen, die nach dem Import in Python beziehungsweise nach dem Laden mit `include` in Julia aufgerufen werden können. PA05 enthält zusätzlich Tests, die beim Laden ausgeführt werden.
+Python 3 or Julia is required, depending on the exercise. No external packages are needed. The files define functions that can be called after importing them in Python or loading them with `include` in Julia. PA05 also contains tests that run when the file is loaded.
 
-Die Lösungen richten sich nach den Eingabeannahmen der jeweiligen Studienaufgabe und sind als eigenständige Arbeitsproben gedacht. Die Aufgabenblätter und Lehrnotebooks sind nicht Teil dieses Repositorys.
+The solutions follow the input assumptions of the respective university exercises and are intended as standalone code samples. The assignment sheets and teaching notebooks are not part of this repository.
 
-## Autor
+## Author
 
 Lennart Kaßburg
